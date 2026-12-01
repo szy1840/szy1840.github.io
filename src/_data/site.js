@@ -10,7 +10,6 @@ export default {
     { label: "Projects", url: "/projects/" },
     { label: "Technical Notes", url: "/technical-notes/" },
     { label: "Writing", url: "/notes-essays/" },
-    { label: "Bookmarks", url: "/bookmarks/" },
     { label: "About", url: "/about/" },
     { label: "Résumé", url: "/resume/" },
   ],
