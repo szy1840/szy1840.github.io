@@ -1,7 +1,7 @@
 export default {
   title: "Ziyan Song",
   tagline: "Software engineer and founder. Building things, and writing to think.",
-  url: "https://szy1840.github.io",
+  url: "https://ziyansong.com",
   author: "Ziyan Song",
   email: "szy1840@gmail.com",
   // English-first navigation
